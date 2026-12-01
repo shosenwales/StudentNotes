@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Notes</string>
+    <string name="title_saved_notes">Saved Notes</string>
+
+    <!-- Input screen -->
+    <string name="heading_new_note">New Note</string>
+    <string name="subheading_new_note">Enter your course note and tap Save Note.</string>
+    <string name="hint_student">Student Name</string>
+    <string name="hint_course">Course/Subject Name</string>
+    <string name="hint_title">Note Title</string>
+    <string name="hint_description">Note Description</string>
+    <string name="btn_save">Save Note</string>
+    <string name="btn_view_notes">View Saved Notes</string>
+
+    <!-- Validation -->
+    <string name="error_student">Please enter the student name</string>
+    <string name="error_course">Please enter the course or subject name</string>
+    <string name="error_title">Please enter a note title</string>
+    <string name="error_description">Please enter a note description</string>
+    <string name="error_save_failed">The note could not be saved. Please try again.</string>
+
+    <!-- Display screen -->
+    <string name="msg_saved">Note saved successfully.</string>
+    <string name="msg_deleted">Note deleted.</string>
+    <string name="label_saved_note">Saved note</string>
+    <string name="label_student">Student</string>
+    <string name="label_course">Course/Subject</string>
+    <string name="label_description">Description</string>
+    <string name="saved_notes_count">Saved notes (%1$d)</string>
+    <string name="empty_list">No notes saved yet.</string>
+    <string name="hint_long_press">Long-press a note to delete it</string>
+    <string name="btn_add_another">Add Another Note</string>
+    <string name="item_meta">By %1$s · %2$s</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_title">Delete note?</string>
+    <string name="delete_message">Delete \"%1$s\"? This cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+</resources>
